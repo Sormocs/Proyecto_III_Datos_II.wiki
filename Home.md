@@ -2,7 +2,8 @@ Welcome to the Proyecto_III_Datos_II wiki!
 
 ## Accesos directos importantes
 
-[Doxygen Documentation](https://githack.com/Sormocs/Proyecto_III_Datos_II/blob/main/Client/html/index.html)
+[Doxygen Documentation Cliente](https://raw.githack.com/Sormocs/Proyecto_III_Datos_II/main/Client/html/index.html)
 
+[Doxygen Documentation Server](https://raw.githack.com/Sormocs/Proyecto_III_Datos_II/main/Server/html/index.html)
 
 [Anexo](https://github.com/Sormocs/Proyecto_III_Datos_II/blob/main/Anexo%20Proyecto%20LDLDS.pdf)
