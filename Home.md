@@ -1,4 +1,4 @@
-Welcome to the Proyecto_III_Datos_II wiki!https://github.com/Sormocs/Proyecto_III_Datos_II/wiki/_new
+Welcome to the Proyecto_III_Datos_II wiki!
 
 ## Accesos directos importantes
 
