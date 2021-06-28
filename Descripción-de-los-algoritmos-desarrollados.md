@@ -93,3 +93,44 @@ string BytesConverter::GenerateString(std::vector<char> c) {
 }
 
 ```
+
+
+## Huffman
+
+Comienza recibiendo un string cualquiera, el cual procesa en sus metodos para obtener cada caractér con su frecuencia respectiva, para de allí comenzar a formar el árbol de Huffman y obteneer el mensaje codificado y comprimido. Lo hace mediante la ayuda de la listaa enlazada StrChar, la cual almacena el valor del a frecuencia de cada caractér junto con este mismo. Se recorre el string y se revisa si el caractér ya se encuentra en la lista, si se encuentra, se aumenta en uno la frecuencia, pero si no se encuentra se crea un nuevo nodo en la lista. De aquí, pasa a formar el árbol, el cuál es un extenso proceso en el cuál los nodos del mismo se crean con 2 caractéres cada uno, y de ahí se van acomodando según la frecuencia, agrupando los nodos en otros nodos que van colocando las frecuencias menores más abajo, para finalmente formar el diccionario con ayuda de dos funciones que son printCodes y printArr, las cuales aparte de mostrar en consola el diccionario obtenido, introducen cada caractér con su código en el árbol en el diccionario.
+```
+struct MinHeapNode* Huffman::newNode(char data, unsigned freq)
+{
+    struct MinHeapNode* temp = (struct MinHeapNode*)malloc(sizeof(struct MinHeapNode));
+
+    temp->left = temp->right = NULL;
+    temp->data = data;
+    temp->freq = freq;
+
+    return temp;
+}
+```
+
+El anterior es un ejemplo de un metodo que crea el nodo nuevo con la información que recibe. Los nodos consisten en los siguientes structs:
+
+```
+struct MinHeapNode {
+
+    char data;
+
+    unsigned freq;
+
+    struct MinHeapNode *left, *right;
+};
+
+struct MinHeap {
+
+    unsigned size;
+
+    unsigned capacity;
+
+    struct MinHeapNode** array;
+};
+```
+
+Luego, para el decode, se recibe un json que contiene toda la información del árbol de huffman, como el mensaje codificado y el código de cada caractér, para así recrear el mensaje sin problemas y se continue con el flujo normal, vuelve a generar el diccionario a partir del json obtenido.
