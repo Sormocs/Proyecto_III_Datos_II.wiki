@@ -79,3 +79,7 @@ public:
 
 
 ```
+
+## Vector <data type>
+
+Se utilizó para el almacenamiento de los chars y los bitset<8> a la hora de la conversión de string a bytes y viceversa.
